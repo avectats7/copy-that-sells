@@ -81,7 +81,7 @@ Even with a sharp idea, a clear audience, a specific promise, and stacked proof,
 
 Read the copy aloud. If you stumble, the reader stumbles. If you run out of breath, sentences are too long. If the words make you cringe to say, the words are wrong.
 
-The fix is the self-edit pass in `self-edit.md`.
+The fix is the self-edit pass in `self-edit.md`. If the rhythm is fine and the copy still reads as machine-written, the problem is structural: run the check in `structural-tells.md`.
 
 ---
 
@@ -100,6 +100,7 @@ The user describes the symptom. You name the cause and propose the fix.
 | "Make it punchier" | Compression not applied | `craft.md` Compression section |
 | "Make it stronger" | Often headline is wrong category | `frameworks.md` Bly's eight |
 | "Something is off" | Usually rhythm or AI tells | `self-edit.md` Layer 2 |
+| "The words are fine but it still sounds like AI" | Structural tells: the explained last line, the unnamed authority, sensation as decoration, the slow start, flat volume, the epilogue, variants on one skeleton | `structural-tells.md`, `self-edit.md` Layer 2b |
 | "The CTA is weak" | Verb is generic; CTA does not mirror the promise | SKILL.md CTA pass |
 | "Hero feels off" | Headline and visual not working as one unit | `craft.md` headline + visual |
 | "Long copy lost me halfway" | Voice drifted; argument lacks shape | `craft.md` long-copy section |

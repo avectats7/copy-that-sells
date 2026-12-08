@@ -4,7 +4,7 @@ Anti-AI Score threshold. Exits non-zero on the first drift, so it doubles as a
 regression guard for the scoring model.
 
 Unlike a shell runner, this imports validate.py and checks the value that
-validate() actually returns — no scraping of printed output. Run from
+validate() actually returns, with no scraping of printed output. Run from
 anywhere: `python3 tests/run-tests.py` or `./tests/run-tests.py`.
 """
 
@@ -37,6 +37,10 @@ CASES = [
      "seamless sleep experience that will transform your life."),
     ("T10", "general", ">=", 5,
      "The red mattress is loved by thousands."),
+    ("T11", "general", "<=", 7,
+     "It's a reminder that great sleep is about more than a mattress."),
+    ("T12", "general", "<=", 7,
+     "Studies show most teams lose four hours a week to reporting."),
 ]
 
 

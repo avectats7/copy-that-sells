@@ -23,6 +23,7 @@ Most copywriting skills give Claude a stack of frameworks and leave it to guess 
 | Diagnostic mode for copy you paste in | Yes | Separate skill (`copy-editing`) | Review principles, no procedure |
 | Native Spanish, five regional variants | Yes | No | No |
 | Banned AI vocabulary in English and Spanish | Yes | No | No |
+| Structural AI tells from published research (StoryScope, COLM 2026) | Yes, ten rules for copy | No | No |
 | Validator script, test suite, CI on every PR | Yes | No | No |
 | Campaign library with verified attribution | 152 entries | No | Ogilvy's own work |
 
@@ -34,6 +35,8 @@ Checked against the Anthropic-published versions as of October 2026.
 
 **It writes Spanish in Spanish.** Rioplatense, mexicano, castellano, andino and caribeño get their own rules for verb position, vos and tú, and banned vocabulary. Three of the fifteen voices in the voice bank are native Spanish registers. Translated English copy reads like translated English copy, and LatAm readers notice.
 
+**It checks the structure, not only the words.** A line can pass every banned list and still read as written by a model: the closing line that explains the ad, "studies show" with no study, the smell of coffee on a software page, three variants on one skeleton. The structural check runs in the self-edit pass and in the idea pass, where most of these are decided.
+
 **It checks its own work with code.** `scripts/validate.py` scores each line for banned phrases, jargon, unproven superlatives and missing specifics. The same pattern file drives the CI gate, so the skill and the gate cannot disagree about what counts as a tell.
 
 When to use something else: the Anthropic `ogilvy` skill goes deeper on Ogilvy himself, and `copywriting` covers page structure for SaaS sites in more detail. Install them alongside this one if you want range.
@@ -42,14 +45,15 @@ When to use something else: the Anthropic `ogilvy` skill goes deeper on Ogilvy h
 
 ## What's inside
 
-A single skill, `copy-that-sells`, with one entry point, eight reference files, and a cookbook of worked examples.
+A single skill, `copy-that-sells`, with one entry point, eleven reference files plus a shared pattern list, and a cookbook of worked examples.
 
 **Core craft.**
 - `SKILL.md`. The workflow. Briefing pass, research pass, idea pass, headline pass, body pass, offer pass, CTA pass, self-edit pass. Two modes: generation and diagnostic.
 - `references/frameworks.md`. Schwartz's five levels of awareness and market sophistication (the selector that picks the headline type). Bly's eight headline categories plus three modern extensions (Listicle, Negative, Outcome-first). The 4 U's. The So-What ladder (features into benefits). AIDA. PAS. BFD. The seven-step direct-response sales letter. Long-copy architecture for sales pages. Voice-of-customer mining. Checklists.
 - `references/craft.md`. The D&AD Copy Book in working form. Find the idea before the words. Make headline and visual one unit. Compress. Vary rhythm. Read aloud. Truth against self. Long-copy seduction. What to do when nothing works.
 - `references/examples.md`. 152 individual campaigns organised into 19 technique and benchmark sections plus tonal masterclasses. Mix of timeless classics, modern always-on brand voice, and recent Cannes/Clio/El Ojo/El Sol winners through 2025. Lookup table you scan when stuck.
-- `references/self-edit.md`. Three-layer final pass. Craft check, anti-AI tells (Era 1 through Era 4 banned word lists in English plus a full Spanish list), truth check. Stops AI tells before they ship.
+- `references/self-edit.md`. Three-layer final pass. Craft check, anti-AI tells (Era 1 through Era 4 banned word lists in English plus a full Spanish list, then the structural check), truth check. Stops AI tells before they ship.
+- `references/structural-tells.md`. What gives copy away after the words are clean. Ten rules drawn from StoryScope (COLM 2026), the research that separated human from AI fiction on structure alone: the explained last line, the unnamed authority, sensation as decoration, the slow start, flat volume, the epilogue, the default convention, the spotless brand, the single voice, and variants on one skeleton. Also lists what from the research does not belong in conversion copy.
 
 **Format and language.**
 - `references/formats.md`. Per-format blueprints with word counts, structures, dos and don'ts: subject line and preheader, cold email, landing hero, pricing page, sales page, billboard, paid social (with a 15-structure hook bank), paid search as responsive search ads, push, App Store, manifesto, pre-roll.
@@ -63,10 +67,10 @@ A single skill, `copy-that-sells`, with one entry point, eight reference files, 
 **Tooling (new in 2.0).**
 - `scripts/validate.py`. A static copy validator you can run from the command line. It flags banned phrases, corporate jargon, unproven superlatives, passive voice, missing specificity, and over-length headlines, and prints an Anti-AI Score out of 10. Wired into the self-edit pass as an optional backstop; `self-edit.md` stays the authority. Deductions scale with the number of violations, so stacked slop scores low instead of coasting on a single flat penalty.
 - `templates/`. Fill-in scaffolds for the six most-requested formats: headline, tagline, billboard, landing-page, email, manifesto. A fast structural start; `formats.md` remains the deeper per-format reference.
-- `references/anti-ai-rules.md`. The quick anti-AI companion to `self-edit.md`: a plain-English swap table (leverage → use, unlock → open, seamless → easy), before/after structural fixes, and three fast tests. Not a banned list — `self-edit.md` and `banned-patterns.txt` own that, so it cannot drift.
+- `references/anti-ai-rules.md`. The quick anti-AI companion to `self-edit.md`: a plain-English swap table (leverage → use, unlock → open, seamless → easy), before/after structural fixes, and three fast tests. Not a banned list: `self-edit.md` and `banned-patterns.txt` own that, so it cannot drift.
 - `references/swipe-file.md`. A short, format-tagged swipe file for a fast pattern hit without opening the full 152-example library.
 - `examples/`. A worked brand brief and its output variations.
-- `tests/`. Ten cases documenting the validator, with `run-tests.py` — an executable runner that asserts each score threshold and exits non-zero on drift.
+- `tests/`. Twelve cases documenting the validator, with `run-tests.py`, an executable runner that asserts each score threshold and exits non-zero on drift.
 
 **Evals.**
 - `evals/`. A regression suite that actually runs. Twelve test prompts, a scoring rubric (with a dedicated diagnostic-mode dimension), a headless runner (`run_evals.py`) that executes prompts through `claude -p` and checks the outputs, and a portable static checker with a `--self-test` mode so a silently broken checker cannot report PASS. CI runs the checker on every PR.
@@ -249,7 +253,7 @@ This makes the work auditable. You see the idea behind the line. You see what wo
 
 ### What is the Copy That Sells skill?
 
-A skill for the Claude family of products (Claude Code, Claude Cowork, the Claude desktop and web apps) that teaches Claude the craft and structure of conversion copywriting. It runs a structured workflow whenever the user asks for copy that should sell. The skill bundles eight reference files covering Schwartz's awareness levels, Bly's direct-response frameworks, D&AD Copy Book craft principles, 152 award-winning ad examples with verified attribution, format blueprints, Spanish craft, a fifteen-voice bank, a diagnostic procedure, and a final self-edit pass that strips AI tells.
+A skill for the Claude family of products (Claude Code, Claude Cowork, the Claude desktop and web apps) that teaches Claude the craft and structure of conversion copywriting. It runs a structured workflow whenever the user asks for copy that should sell. The skill bundles eleven reference files covering Schwartz's awareness levels, Bly's direct-response frameworks, D&AD Copy Book craft principles, 152 award-winning ad examples with verified attribution, format blueprints, Spanish craft, a fifteen-voice bank, a diagnostic procedure, the structural tells from the StoryScope research, and a final self-edit pass that strips AI tells.
 
 ### Who is this for?
 
@@ -300,6 +304,7 @@ copy-that-sells/
 │       │   ├── craft.md         D&AD Copy Book lessons.
 │       │   ├── examples.md      152 campaigns by technique, verified.
 │       │   ├── self-edit.md     Anti-AI rules (EN Era 1-4, ES). Final pass.
+│       │   ├── structural-tells.md  Structural tells from StoryScope. Ten rules for copy.
 │       │   ├── formats.md       Per-format blueprints with word counts.
 │       │   ├── spanish-craft.md Spanish writing rules. Regional variants.
 │       │   ├── voice-bank.md    Fifteen voices with samples.
@@ -317,7 +322,7 @@ copy-that-sells/
 │       ├── scripts/
 │       │   └── validate.py     Static copy validator + Anti-AI Score.
 │       ├── tests/
-│       │   ├── validation-tests.md  Ten documented validator cases.
+│       │   ├── validation-tests.md  Twelve documented validator cases.
 │       │   └── run-tests.py          Runnable suite; non-zero on drift.
 │       ├── examples/           Worked brand brief + output variations.
 │       └── cookbook/

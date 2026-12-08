@@ -1,4 +1,4 @@
-# Landing Page Template — Before/After/Bridge + Social Proof
+# Landing Page Template: Before/After/Bridge + Social Proof
 
 ## Structure
 
@@ -9,20 +9,21 @@ Promise the transformation. Lead with the benefit.
 Specific proof or mechanism. How does it work?
 
 ### 3. Before
-Acknowledge the pain. Make it felt.
-"Tired of..." / "Sick of..." / "Frustrated by..."
+Acknowledge the pain. Make it felt through the situation and its cost, not a body sensation.
+"Third late invoice this quarter." / "Still rebuilding the same report every Tuesday?"
 
 ### 4. After
-Paint the picture. Make them want it.
-"Imagine..." / "Picture..." / "What if..."
+Show the outcome as a specific, ordinary moment. Make them want it.
+"Tuesday, 9am: the report is already in Slack." Do not open with "Imagine" or "Picture" (both are on the banned list as attention devices), and do not narrate the feeling of arriving there.
 
 ### 5. Bridge
 How you get there. Product as vehicle.
 "[Product] does [mechanism] so you can [outcome]."
 
 ### 6. Social Proof
-3 testimonials minimum. Photos, names, specific results.
-Format: "'[Quote]' — [Name], [credential], [specific result]"
+Real, cleared testimonials only. Photos, names, specific results. If the user has none, leave a placeholder and say so in Notes. Never write one.
+Format: "'[Quote]'" then, on the next line: [Name], [credential], [specific result].
+Pick quotes that carry a fact or a moment, not quotes that state the moral ("It changed how I think about sleep").
 
 ### 7. CTA
 One action. One button. No choices = no paralysis.
@@ -36,6 +37,7 @@ Action verb + specific outcome.
 - CTA above the fold. CTA at the bottom. One in the middle if long.
 - No exclamation marks in premium/luxury.
 - White space is your friend.
+- Nothing after the final CTA. No closing line that explains what the page meant.
 
 ## Output Format
 ```

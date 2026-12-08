@@ -87,6 +87,18 @@ en  banned  seamless(ly)?
 en  banned  disruptiv(e|ely)
 en  banned  unleash(es|ed|ing)?
 
+# Structural proxies (StoryScope, COLM 2026): the stated takeaway and the
+# unnamed authority. Structure cannot be caught by a word list; these are the
+# phrases that most often carry it. The full structural check is prose, in
+# references/structural-tells.md.
+en  banned  it'?s a reminder that
+en  banned  the lesson (here )?is
+en  banned  (that'?s|this is|is) what it'?s all about
+en  banned  studies (show|suggest|have shown)
+en  banned  experts (agree|say)
+en  banned  industry research (shows|suggests|says)
+en  banned  trusted by (leading|top|the world'?s best) (brands|companies|teams)
+
 # ---------------------------------------------------------------------------
 # English — jargon (light)
 # ---------------------------------------------------------------------------
@@ -192,6 +204,9 @@ es  banned  súmate al cambio
 es  banned  sumate a la revolución
 es  banned  no es (sólo|solo) .+, es
 es  banned  no se trata de .+, sino
+es  banned  la lección es
+es  banned  estudios (demuestran|muestran)
+es  banned  los expertos (coinciden|afirman)
 
 # ---------------------------------------------------------------------------
 # Spanish — jargon (light): softer corporate verbs and puffery adjectives

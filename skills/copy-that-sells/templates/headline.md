@@ -1,10 +1,10 @@
-# Headline Template — Bly's 4U Formula
+# Headline Template: Bly's 4U Formula
 
 ## Checklist Before Writing
-- [ ] Urgent — Why now? Deadline, scarcity, pain point.
-- [ ] Unique — Hasn't been said this way before.
-- [ ] Ultra-specific — Numbers, names, exact outcomes.
-- [ ] Useful — Clear benefit to the reader.
+- [ ] Urgent: Why now? Deadline, scarcity, pain point.
+- [ ] Unique: Hasn't been said this way before.
+- [ ] Ultra-specific: Numbers, named sources, names, exact outcomes.
+- [ ] Useful: Clear benefit to the reader.
 - [ ] Active voice only.
 - [ ] ≤ 12 words (print) or ≤ 10 words (digital) or ≤ 7 words (billboard).
 
@@ -26,7 +26,7 @@
 "Finally: [product] that [specific benefit]"
 
 ### 6. Testimonial
-"'[Quote]' — [Name], [credential]"
+"'[Quote]'" then, on the next line: [Name], [credential]. Use a real, cleared quote only.
 
 ### 7. Direct
 "[Benefit] for [audience] who [qualifier]"
@@ -42,7 +42,7 @@
 ## Output Format
 ```
 ## Strategy Note
-[Why this angle works — 1-2 sentences]
+[Why this angle works, in 1 or 2 sentences]
 
 ## Variations
 
@@ -66,6 +66,7 @@
 - Passive voice check: [PASS / FAIL]
 - Specificity check: [PASS / FAIL]
 - "So what?" test: [PASS / FAIL]
+- Structural check (no explained line, named sources, options on different skeletons): [PASS / FAIL]
 - Human voice check: [PASS / FAIL]
 - **Overall Anti-AI Score: [1-10]**
 ```

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "copy-that-sells",
-  "description": "A Claude skill that writes copy which sells — print ads, OOH, headlines, landing pages, emails. Distributed as a single-plugin marketplace.",
+  "description": "A Claude skill that writes copy which sells: print ads, OOH, headlines, landing pages, emails. Distributed as a single-plugin marketplace.",
   "owner": {
     "name": "Tato Polanco",
     "url": "https://github.com/avectats7"

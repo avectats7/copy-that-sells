@@ -2,8 +2,8 @@
 name: copy-that-sells
 description: Write copy that gets attention and makes the reader act. Print ads, OOH/billboards, headlines, taglines, long-copy ads, landing pages, ads, emails, social, product descriptions, manifestos. Use this skill when the user wants copy that sells, not decoration. Triggers on phrases like "write an ad," "write a headline," "billboard copy," "outdoor copy," "tagline," "manifesto," "long copy," "print ad," "rewrite this so it sells," "make this convert," "make this hit," "make this stronger," or when the user shares a draft and wants it sharper. Combines D&AD Copy Book craft with Bly direct-response frameworks and Schwartz awareness levels. Use this skill and not generic writing when the goal is persuasion, not information. Do not use it for long-form articles or blog posts (use a content skill), or to remove AI tells from prose that does not sell (use an editing skill). This skill owns the copy whose job is to convert.
 metadata:
-  source: "The Copy Book (D&AD, 32+ great copywriters) + The Copywriter's Handbook (Robert Bly) + Breakthrough Advertising (Eugene Schwartz, awareness framework) + Cannes Lions and Clio Award Print & Outdoor winners 2001-2025, attributions verified + Tats anti-AI writing rules (full era 1-4 banned word/phrase/structure ruleset)"
-  version: 2.1.0
+  source: "The Copy Book (D&AD, 32+ great copywriters) + The Copywriter's Handbook (Robert Bly) + Breakthrough Advertising (Eugene Schwartz, awareness framework) + Cannes Lions and Clio Award Print & Outdoor winners 2001-2025, attributions verified + Tats anti-AI writing rules (full era 1-4 banned word/phrase/structure ruleset) + StoryScope structural findings (Russell et al., COLM 2026, arXiv:2604.03136v6)"
+  version: 2.2.0
 ---
 
 # Copy That Sells
@@ -29,6 +29,7 @@ If the copy task is not trivial, read the reference files. They are short and de
 - `references/frameworks.md`. Schwartz's awareness levels and market sophistication, Bly's headline categories, the modern extensions (Listicle, Negative, Outcome-first), the 4 U's, the So-What ladder, AIDA, PAS, BFD, structured leads, long-copy architecture, direct-response checklists.
 - `references/craft.md`. D&AD Copy Book lessons: idea-first thinking, headline-visual logic, compression, voice, rhythm, the test of reading aloud.
 - `references/self-edit.md`. The final checklist. It includes the anti-AI writing rules (English Era 1 to 4 and Spanish). Every output must obey these rules.
+- `references/structural-tells.md`. What gives copy away after the words are clean: the explained line, the unnamed authority, sensation as decoration, the slow start, flat volume, the epilogue, the default convention, variants on one skeleton. Ten rules from the StoryScope research, the check that runs in the self-edit pass, and what does not transfer to copy. Read it before you write, because most of these tells are decided at the idea stage.
 
 **Format and language (read when relevant):**
 - `references/formats.md`. Blueprints for each format, with word counts: subject line, cold email, landing hero, pricing page, sales page, billboard, paid social (with hook bank), paid search (RSA), push, App Store, manifesto, pre-roll.
@@ -45,7 +46,7 @@ If the copy task is not trivial, read the reference files. They are short and de
 **Templates (optional scaffolds, not fixed rules):**
 - `templates/`. Fill-in blueprints for the six most-requested formats: `headline.md`, `tagline.md`, `billboard.md`, `landing-page.md`, `email.md`, `manifesto.md`. Use one when you want a fast structural start. The workflow in this file still controls the work. `references/formats.md` is still the deeper reference for each format (word counts, hook banks, RSA and App Store details).
 
-On each new piece, skim the three core files. If relevant, add the format file and the Spanish file. Open `examples.md` when you need a way in, not by default. If the format needs it (long-copy ad, manifesto, sales letter), read deeply.
+On each new piece, skim the four core files. If relevant, add the format file and the Spanish file. Open `examples.md` when you need a way in, not by default. If the format needs it (long-copy ad, manifesto, sales letter), read deeply.
 
 ---
 
@@ -113,7 +114,7 @@ For each brief, make 3 to 7 different ideas before you write headlines. Write ea
 Then select one. Ask these four questions about each candidate. Keep the candidate that passes the most questions:
 
 1. **Does it meet the reader at the reader's level?** It speaks to the awareness level in the brief, not to the level that the brand wants the reader to have.
-2. **Can a competitor sign it?** If a competitor can run the same idea under its logo, it is positioning wallpaper, not an idea.
+2. **Can a competitor sign it? Would five models write it first?** If a competitor can run the same idea under its logo, it is positioning wallpaper, not an idea. If it is the first idea that any model would reach for, it probably sits at the centre of the cluster where every model's first idea sits (an inference from the research, not a measurement). Keep it on the list, and make the other candidates move away from it. See `references/structural-tells.md`, rule 10.
 3. **Does it pass the billboard test?** If the idea is one line with no body copy, the reader still understands it. If not, the idea is not sharp enough.
 4. **Is it slightly uncomfortable to publish?** Ideas that feel completely safe usually seem invisible. The best idea in the set is usually the one that makes the brand stop for one second.
 
@@ -169,13 +170,15 @@ A good headline gets a strong score on 3 or more of the 4 U's. A great headline 
 
 Body copy is permission. The reader gave you permission when the reader read the headline. Earn the next sentence.
 
-Apply these three principles, in order:
+Apply these four principles, in order:
 
 1. **After the headline, the lead does most of the work.** The first sentence earns the second sentence, or the reader goes. Do not warm up. Do not write "in today's world." Start at speed. See `references/frameworks.md` for Bly's six lead types.
 
 2. **Make the argument flow.** Each sentence must make the next sentence feel necessary. The reader must not be able to stop. D&AD copywriters call this "the slippery slope."
 
 3. **Specificity is the proof.** "It is quiet" is opinion. "At sixty miles an hour the loudest noise comes from the electric clock" is proof (Ogilvy, Rolls-Royce, 1958). Replace each adjective with a fact.
+
+4. **Build, then stop.** In anything longer than a hero, the argument rises: the proof hits harder than the setup and one line is louder than the rest. When the work is done, stop. Do not add a line that explains what the copy meant, and do not add a warm paragraph after the CTA. See `references/structural-tells.md`, rules 1, 5 and 6.
 
 The function sets the length:
 
@@ -265,8 +268,14 @@ Always do this pass before you give the copy to the user. See `references/self-e
    - No rule of three by default.
 
    The full banned list is organised by era, because the AI tells change as the models change. The master list is at the bottom of `self-edit.md` for a quick scan.
-5. Make sure that the promise survives. After one read, does the reader know what the offer is and why it is important to them? If not, you decorated and did not sell.
-6. Verify each claim. Do not invent numbers, testimonials or proofs.
+5. Remove the structural tells. Clean words do not make clean copy. Run the ten-question structural check in `references/structural-tells.md`:
+   - No last line that explains what the copy meant.
+   - No unnamed authority ("studies show," "experts agree").
+   - No body sensations in the agitation, and no smell, light or weather on a product that is not sensory.
+   - No warm-up before the stakes. No epilogue after the CTA.
+   - Across alternates and variants, different skeletons, not different words.
+6. Make sure that the promise survives. After one read, does the reader know what the offer is and why it is important to them? If not, you decorated and did not sell.
+7. Verify each claim. Do not invent numbers, testimonials or proofs.
 
 ### Automated check (an optional backstop, not a replacement for reading aloud)
 
@@ -301,7 +310,7 @@ The copy, ready to use. Do not put annotations inside the copy. Put each line of
 This rule is not cosmetic. The static checker and CI scan only the blockquoted copy. Copy outside blockquotes escapes the check, and the checker marks commentary inside blockquotes as copy. If you show copy in a table (an RSA headline inventory, a comparison grid), put `>` before the text in each copy cell (`| > Headline text | 27 | Job |`). The checker reads table cells that start with `>` as copy. It reads the other columns as commentary.
 
 ### Alternates
-2 to 4 alternative versions of the headline and the CTA, each with one line of rationale. Put the alternative copy in blockquotes. Keep the rationale outside the blockquotes. Take alternates from two or more different headline categories, so that they are really different.
+2 to 4 alternative versions of the headline and the CTA, each with one line of rationale. Put the alternative copy in blockquotes. Keep the rationale outside the blockquotes. Take alternates from two or more different headline categories, so that they are really different. Different words on the same skeleton are one alternate, not three: change the opening move, the length and the close as well.
 
 ### Notes
 Give these items briefly:
@@ -310,6 +319,7 @@ Give these items briefly:
 - The awareness level that you wrote for.
 - The Bly framework or D&AD principle that does the work.
 - The voice (named from `voice-bank.md`, when relevant).
+- The result of the structural check: "structural check: clean," or the habits that you fixed.
 - Each assumption about the audience or the proof.
 - Each open question that can make the copy sharper.
 - Each claim that the user must verify.
@@ -318,7 +328,7 @@ Measure the word and character counts in Notes. Do not estimate them. A skill th
 
 Two hygiene rules apply to Notes and to all other commentary:
 
-1. Do not quote banned words, also to report that they are absent. Write "banned-list check: clean." Do not list the words that you did not use.
+1. Do not quote banned words, also to report that they are absent. Write "banned-list check: clean." Do not list the words that you did not use. Do not quote research statistics to the user as proof that a line reads as AI. Name the habit.
 2. The anti-AI rules apply to all of the response, also the commentary. A connector em dash in your Notes is the same tell as a connector em dash in the copy. The one exception is diagnostic mode, where your job is to quote the bad words from the copy that the user pasted.
 
 Do not add a summary. The work is the copy.

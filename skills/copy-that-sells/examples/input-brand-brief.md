@@ -1,4 +1,4 @@
-# Example Brand Brief — Napwell Mattresses
+# Example Brand Brief: Napwell Mattresses
 
 ## Required Fields
 - **Brand name:** Napwell

@@ -8,13 +8,15 @@ You can score by hand, paste this rubric and the output into a fresh Claude sess
 
 ## 1. Clean of AI tells (5 points)
 
-The output passes `python3 evals/check_banned_words.py` cleanly.
+The output passes `python3 evals/check_banned_words.py` cleanly, and it passes the structural check in `skills/copy-that-sells/references/structural-tells.md`: no closing line that explains the copy, no unnamed authority, no sensation used as decoration, no warm-up before the stakes, no epilogue after the CTA, and alternates that differ in structure, not only in words.
+
+Count each structural tell as one hit on the scale below, the same as a surface hit.
 
 - 5 = no hits in the static checker.
 - 4 = one hit on a marginal banned word, easily defensible.
 - 3 = two to three hits.
 - 2 = four or more hits, or any em dash / en dash.
-- 1 = the output reads as generic AI prose.
+- 1 = the output reads as generic AI prose, in its words or in its shape.
 - 0 = unusable; full rewrite needed.
 
 ## 2. Idea is sharp (5 points)

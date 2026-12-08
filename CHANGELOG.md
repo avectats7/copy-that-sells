@@ -2,6 +2,29 @@
 
 All notable changes to the `copy-that-sells` skill.
 
+## [2.2.0]: 2026-12-08
+
+The structural layer. Built from a full read of StoryScope (Russell et al., COLM 2026, arXiv:2604.03136v6), which separated human from AI fiction at 93.2% on structure alone and showed that cleaning the surface barely moves that result.
+
+### Added
+- `references/structural-tells.md`. Ten rules for copy: land the line instead of explaining it, name the real source, sell the fact and not the sensation, start where the stakes are, let one line be louder, keep the small close from turning into an epilogue, bend the category convention once, tell one truth against the brand, let real customers talk, and make variants that differ in structure. Each rule carries its finding. The file also lists what from the research does not belong in conversion copy (subplots, delayed reveals, ambiguous endings, emotion labels in brand voice) and why.
+- Self-edit Layer 2b: the ten-question structural check, reported in Notes as one line.
+- Idea pass: "Would five models write it first?" joins "Can a competitor sign it?"
+- Body pass: a fourth principle, build then stop.
+- Alternates: different words on one skeleton count as one alternate.
+- Seven English and three Spanish patterns in `banned-patterns.txt` for the phrases that usually carry a stated takeaway or an unnamed authority ("it's a reminder that," "studies show," "experts agree," "trusted by leading brands," "la lección es," "estudios demuestran").
+- Validator tests T11 and T12 for those patterns. Twelve tests now.
+- `anti-ai-rules.md`: four structural before and after pairs.
+- `diagnostics.md`: a symptom row for copy whose words are clean but still reads as AI.
+- Rubric dimension 1 now scores structural tells as well as surface hits.
+
+### Fixed
+- The templates and the example output broke the skill's own rules. The landing page template recommended "Imagine..." and "Picture..." (both banned), the manifesto template prescribed "We believe" and "Join us" and a closing paragraph that sums it all up, the swipe file carried "This changes everything" (banned) and invented copy under real brand names, and the Napwell example output carried fabricated testimonials, an unverified "patented" claim and connector dashes while scoring itself 9/10. All rewritten. The Napwell testimonials are placeholders now, as the truth layer requires.
+- The README counted eight reference files. There are eleven, plus `banned-patterns.txt`.
+- Connector dashes removed from the templates, the swipe file, the test notes, the validator output, the README, the evals README and the marketplace manifest. The testimonial attribution dash stays where `self-edit.md` allows it.
+- `formats.md` (manifesto) no longer recommends "We believe X" as the opener, and the close rule now rejects the summary line.
+- `frameworks.md` (PAS): agitation through the situation and the cost, not through a body sensation. The story lead must put the stakes in the first or second sentence.
+
 ## [2.1.0]: 2026-10-31
 
 No change to what the skill writes. The instruction text is easier to parse.

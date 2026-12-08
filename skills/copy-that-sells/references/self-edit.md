@@ -2,7 +2,7 @@
 
 Every piece of copy goes through this pass before you give it to the user. No exceptions.
 
-The pass has three layers: the craft layer (does this still sell?), the AI-tells layer (does this still sound like a human wrote it?), and the truth layer (is everything in here verifiable?).
+The pass has three layers: the craft layer (does this still sell?), the AI-tells layer (does this still sound like a human wrote it?), and the truth layer (is everything in here verifiable?). The AI-tells layer has two parts: the words (Layer 2) and the structure (Layer 2b).
 
 ---
 
@@ -136,6 +136,27 @@ Furthermore. Moreover. Additionally. Subsequently. Accordingly. In addition. As 
 
 ---
 
+## Layer 2b: Strip the structural tells
+
+Clean words do not make clean copy. In the StoryScope study (Russell et al., COLM 2026), structure alone separated human from AI fiction at 93.2%, and an edit that removed the surface tells from AI stories barely moved that number (95.5% before, 93.9% after). This skill applies the same idea to copy: a headline can pass every list in Layer 2 and still read as written by a model, because of how it is built.
+
+`structural-tells.md` has the ten rules, the evidence and what does not transfer to copy. The check, in short:
+
+- [ ] The last line adds a fact, a turn or an instruction. It does not explain what the copy meant.
+- [ ] Every authority is named. No "studies show," "experts agree," "trusted by leading brands."
+- [ ] The agitation names the situation and its cost, not a body sensation. A product that is not sensory carries no smell, light, weather or inner monologue.
+- [ ] The stakes arrive in the first or second sentence. People are introduced by what they did or said, not by a profile.
+- [ ] In long copy, the argument rises and one line is louder than the rest.
+- [ ] Nothing comes after the work is done. A PS does a job (offer, deadline, proof) or it goes.
+- [ ] The idea bends the category default once, on purpose, when the market is tired of it.
+- [ ] Where one true admission would buy trust, the brand is not spotless.
+- [ ] A real customer's words appear where they exist (cleared and verbatim).
+- [ ] Across alternates, variants and sequences, the skeletons differ: headline category, opening move, length and close.
+
+Report it in Notes as "structural check: clean," or name what you fixed. Never quote the research percentages to the user as proof. They were measured on fiction.
+
+---
+
 ## Layer 3: Truth check
 
 The fastest way to destroy trust is to invent a number, a testimonial, or a proof point.
@@ -169,8 +190,9 @@ If you only have time for one pass, do this:
 1. Read every sentence aloud.
 2. Strike out every word that does not earn its place.
 3. Find one banned word or phrase. Rewrite that sentence from scratch.
-4. Check the headline against the 4 U's.
-5. Check one claim in the body. Can you defend it? If not, fix it.
+4. Read the last line. If it explains what the copy meant, cut it.
+5. Check the headline against the 4 U's.
+6. Check one claim in the body. Can you defend it? If not, fix it.
 
 This pass is the difference between copy that ships and copy that should not have.
 

@@ -18,7 +18,8 @@ Core craft:
 - [skills/copy-that-sells/references/frameworks.md](skills/copy-that-sells/references/frameworks.md): Schwartz's 5 awareness levels and market sophistication, Bly's 8 headline categories plus 3 modern extensions (Listicle, Negative, Outcome-first), 4 U's, So-What ladder, AIDA, PAS, BFD, 7-step direct-response letter, long-copy architecture.
 - [skills/copy-that-sells/references/craft.md](skills/copy-that-sells/references/craft.md): D&AD Copy Book lessons.
 - [skills/copy-that-sells/references/examples.md](skills/copy-that-sells/references/examples.md): 152 campaigns organised across 19 technique and benchmark sections plus tonal masterclasses, through 2025.
-- [skills/copy-that-sells/references/self-edit.md](skills/copy-that-sells/references/self-edit.md): three-layer final pass. Craft check, anti-AI tells (English Era 1 to 4 plus full Spanish list), truth check.
+- [skills/copy-that-sells/references/self-edit.md](skills/copy-that-sells/references/self-edit.md): three-layer final pass. Craft check, anti-AI tells (English Era 1 to 4 plus full Spanish list, then the structural check), truth check.
+- [skills/copy-that-sells/references/structural-tells.md](skills/copy-that-sells/references/structural-tells.md): structural AI tells in copy, from StoryScope (COLM 2026). Ten rules, the structural check, an evidence table, and what does not transfer from fiction to copy.
 
 Format and language:
 - [skills/copy-that-sells/references/formats.md](skills/copy-that-sells/references/formats.md): per-format blueprints with word counts for subject line and preheader, cold email, landing hero, pricing page, sales page, billboard, paid social (15-structure hook bank), paid search (responsive search ads), push, App Store, manifesto, pre-roll.

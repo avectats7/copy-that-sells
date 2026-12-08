@@ -52,7 +52,7 @@ python3 evals/check_banned_words.py --copy-only skills/copy-that-sells/cookbook/
 python3 evals/check_banned_words.py --self-test
 ```
 
-The self-test exists because of a real incident in an earlier bash version: it used `grep -P`, which BSD grep on macOS rejects, and the error was silenced, so em dashes passed undetected on the machine the skill was developed on. The checker is now pure Python (no such portability trap), but the principle stands — a checker that cannot fail is worse than no checker. CI runs the self-test before trusting anything else.
+The self-test exists because of a real incident in an earlier bash version: it used `grep -P`, which BSD grep on macOS rejects, and the error was silenced, so em dashes passed undetected on the machine the skill was developed on. The checker is now pure Python (no such portability trap), but the principle stands: a checker that cannot fail is worse than no checker. CI runs the self-test before trusting anything else.
 
 ## What runs in CI
 
@@ -60,7 +60,7 @@ The `lint` job in `.github/workflows/build.yml` runs on every PR touching `skill
 
 1. the checker self-test,
 2. the checker in `--copy-only` mode over the five cookbook files,
-3. the scorer's ten validator tests (`skills/copy-that-sells/tests/run-tests.py`),
+3. the scorer's twelve validator tests (`skills/copy-that-sells/tests/run-tests.py`),
 4. the checker over any saved outputs in `evals/outputs/`.
 
 Running the twelve prompts themselves needs an authenticated `claude` CLI, so prompt runs stay local (or in a future workflow with an API key secret). Run `python3 evals/run_evals.py` before any release commit.
@@ -79,5 +79,6 @@ Running the twelve prompts themselves needs an authenticated `claude` CLI, so pr
 - Whether the headline survives the 4 U's. That is the rubric's job.
 - Whether the voice is right for the brief.
 - Truth checks. Fabricated proofs pass the static checker; the truth layer is the human's.
+- Most structural tells. The checker catches the phrases that usually carry a stated takeaway or an unnamed authority ("it's a reminder that," "studies show"). It cannot see an epilogue, a slow start, flat volume or five variants on one skeleton. The rubric's first dimension scores those.
 
 For all of the above, use the rubric and a human (or the `SCORE=1` critic) pass.

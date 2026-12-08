@@ -369,16 +369,17 @@ Match the hook to the awareness level: mirrors and confessions for problem-aware
 
 **Structure.**
 
-1. **Open with a stance.** Not a description. A position. "We believe X." Or, stronger, "Most people think X. We think Y."
+1. **Open with a stance.** Not a description. A position. "Most people think X. We think Y." Or the stance stated flat, with no preamble: "We disagree with most coffee marketing."
 2. **Build the case.** Specifics, not abstractions. Why this matters now. What is at stake.
 3. **Name the enemy.** Manifestos work because they name what they are against. The competitor, the category orthodoxy, the false promise, the easy path.
 4. **The shift.** The future the manifesto wants. Concrete.
-5. **The invitation.** Closing line. Quiet, not shouty. "Join us" is weak. "Build it with us" is stronger. The best manifestos end on an observation, not a button.
+5. **The invitation.** Closing line. Quiet, not shouty. "Join us" is weak. "Build it with us" is stronger. The best manifestos end on an observation, not a button. An observation is a new thought. A line that sums up what the manifesto meant is not an observation; cut it.
 
 **Avoid.**
 
 - Anaphora used as a crutch. "We believe X. We believe Y. We believe Z." Powerful once, exhausted by the third repetition.
 - "Imagine a world where..." This opening kills the manifesto.
+- "We believe" as the default opener. It is the category convention, the form every manifesto reaches for first. Use it only as a deliberate choice, never as the starting point.
 - Generic enemies. "Mediocrity" is not an enemy. "The 40-hour reporting cycle" is.
 
 ---

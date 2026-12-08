@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Copy That Sells — Quality Validator
+Copy That Sells: Quality Validator
 Run: python validate.py "Your copy here" --format headline
 """
 
@@ -112,7 +112,7 @@ def check_specificity(text: str) -> Tuple[bool, str]:
         r"Saturday|Sunday|\d{4}|\$|€|£|percent|%)\b", text, re.IGNORECASE))
     if has_numbers or has_specifics:
         return True, "Contains specific details (numbers, dates, currency)"
-    return False, "No specific details found — add numbers, dates, or concrete facts"
+    return False, "No specific details found. Add numbers, dates, or concrete facts"
 
 
 def check_headline_length(text: str, fmt: str) -> Tuple[bool, str]:
@@ -162,7 +162,7 @@ def validate(text: str, fmt: str = "general") -> dict:
 
 def print_report(results: dict, text: str):
     print("=" * 60)
-    print("COPY THAT SELLS — QUALITY VALIDATION REPORT")
+    print("COPY THAT SELLS: QUALITY VALIDATION REPORT")
     print("=" * 60)
     print(f"\nInput: \"{text[:80]}{'...' if len(text) > 80 else ''}\"\n")
     checks = [
@@ -175,22 +175,22 @@ def print_report(results: dict, text: str):
     ]
     for label, key, pass_msg, fail_msg in checks:
         passed, details = results[key]
-        status = f"PASS: {pass_msg}" if passed else f"FAIL: {fail_msg}"
+        status = pass_msg if passed else fail_msg
         detail_str = ""
         if isinstance(details, list) and details:
-            detail_str = f" — Found: {', '.join(details[:3])}"
+            detail_str = f". Found: {', '.join(details[:3])}"
         elif isinstance(details, str) and details:
-            detail_str = f" — {details}"
+            detail_str = f". {details}"
         print(f"  {label:<20} {status}{detail_str}")
     score = results["anti_ai_score"]
     score_bar = "█" * score + "░" * (10 - score)
     print(f"\n  Anti-AI Score: [{score_bar}] {score}/10")
     if score >= 8:
-        print("  PASS: Excellent — This copy passes the human test.")
+        print("  PASS: Excellent. This copy passes the surface test. Run the structural check in references/structural-tells.md by hand.")
     elif score >= 5:
-        print("  WARN: Decent — Some AI-tells detected. Review flagged items.")
+        print("  WARN: Decent. Some AI tells detected. Review flagged items.")
     else:
-        print("  FAIL: Needs rewrite — Too many AI indicators. Start over.")
+        print("  FAIL: Needs rewrite. Too many AI indicators. Start over.")
     print("=" * 60)
 
 

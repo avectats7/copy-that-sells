@@ -150,6 +150,8 @@ What makes long copy work:
 
 6. **The close is small, not loud.** Long copy that builds beautifully and ends with a screaming CTA betrays itself. End the way you started. A quiet instruction. A small invitation. The work has already been done.
 
+   Small is not the same as extra. The model habit is the opposite failure: one more warm paragraph after the instruction, or a closing line that explains what the ad meant. The Patek line works because it puts what the reader already feels into words the reader had not found. It does not summarise the argument. Stop at the instruction. See `structural-tells.md`, rules 1 and 6.
+
 The Patek Philippe long-copy line "You never actually own a Patek Philippe. You merely look after it for the next generation" sits in long-copy ads about heritage, craft, and the generations that own the watch. The body builds a case. The line at the end is the conclusion the reader already feels.
 
 ---
@@ -185,7 +187,7 @@ From the collected D&AD essays, in plain language:
 - Read it aloud.
 - Tell the truth, including against yourself when useful.
 - Use specifics. "At sixty miles an hour" beats "very quietly."
-- The reader is smart. Do not over-explain.
+- The reader is smart. Do not over-explain. The line that tells the reader what the ad meant is the first line to cut.
 - Long copy works if the long copy is good.
 - The close is small. The body has done the work.
 - When stuck, go back to the brief and to a real customer.

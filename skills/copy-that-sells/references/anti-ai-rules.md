@@ -4,8 +4,8 @@ The fast-fix companion to `self-edit.md`. When a line trips the banned-word chec
 
 This file is deliberately **not** a banned-word list. Two places own that, and a third hand-kept copy would only drift from them:
 
-- **`references/self-edit.md`** — the canonical prose ruleset: English Era 1 to 4, the full Spanish list, structural patterns, and the quick-reference master lists. This is the authority.
-- **`references/banned-patterns.txt`** — the machine-readable list the scorer (`scripts/validate.py`) and the CI checker (`evals/check_banned_words.py`) both read. New words go here.
+- **`references/self-edit.md`**: the canonical prose ruleset: English Era 1 to 4, the full Spanish list, structural patterns, and the quick-reference master lists. This is the authority.
+- **`references/banned-patterns.txt`**: the machine-readable list the scorer (`scripts/validate.py`) and the CI checker (`evals/check_banned_words.py`) both read. New words go here.
 
 Use this file for the move you make *after* something is flagged: the human word that replaces the AI one, the shape that replaces the AI shape.
 
@@ -67,6 +67,24 @@ The banned-word check catches vocabulary. These are the shapes that read as AI e
 ### Generic opener to specific hook
 - AI: In today's world, businesses face many challenges.
 - Human: Your competitor just took your best customer.
+
+### Explained close to earned close
+- AI: ...and it ships in 9 minutes. Because the details are what really matter.
+- Human: ...and it ships in 9 minutes. Start free.
+
+### Unnamed authority to named source
+- AI: Studies show that most teams waste hours on reporting.
+- Human (only if the survey exists): Our 2026 survey of 412 finance leads put it at 4.1 hours a week.
+
+### Body sensation to situation and cost
+- AI: You know that sinking feeling when the invoice is late again.
+- Human: Third late invoice this quarter. That is 41 days of your cash in their account.
+
+### One skeleton, three skins to three skeletons
+- AI: "Save 4 hours a week." / "Save 4 hours every Tuesday." / "Get 4 hours back each week."
+- Human: "Save 4 hours a week." / "Your Tuesday report, written by 9am." / "Still pasting numbers into slides?"
+
+These four are structural. The full set of ten, and what does not transfer from the research to copy, is in `structural-tells.md`.
 
 ## Three fast tests
 

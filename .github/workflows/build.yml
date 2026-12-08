@@ -34,7 +34,7 @@ jobs:
         run: python3 evals/check_banned_words.py --copy-only skills/copy-that-sells/cookbook/0*.md
 
       - name: Validator tests pass
-        # The scorer's ten cases, asserted against its current scoring so a
+        # The scorer's twelve cases, asserted against its current scoring so a
         # silent regression fails the build.
         run: python3 skills/copy-that-sells/tests/run-tests.py
 
@@ -87,6 +87,7 @@ jobs:
             "copy-that-sells/references/formats.md"
             "copy-that-sells/references/diagnostics.md"
             "copy-that-sells/references/voice-bank.md"
+            "copy-that-sells/references/structural-tells.md"
           )
           contents=$(unzip -l dist/copy-that-sells.skill | awk '{print $NF}')
           for f in "${required[@]}"; do

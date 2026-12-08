@@ -160,7 +160,7 @@ Announce something the reader did not know.
 "As of Tuesday morning, your bank can no longer charge you for unsuccessful transactions. This changes the math on every account in the UK."
 
 ### 2. The story lead
-Drop the reader into a moment. A specific person, a specific tension.
+Drop the reader into a moment. A specific person, a specific tension. Something happens in the first sentence, or the stakes arrive in the second. A lead that sets the scene and waits is a warm-up, not a story.
 "Maria opened her laptop at 6.47 on a Sunday. She had four hours to close the round. The pitch deck was still wrong."
 
 ### 3. The provocative-question lead
@@ -200,7 +200,7 @@ Use AIDA to diagnose a draft. Read it and ask: where does Attention end and Inte
 The shortest reliable structure for short ads, emails, and landing-page hero sections.
 
 - **Problem.** Name the pain in the reader's own language.
-- **Agitate.** Make the pain felt. Show its cost, its frequency, its emotional weight. Without this step, the reader nods and clicks away.
+- **Agitate.** Make the pain felt. Show its cost, its frequency, its emotional weight. Without this step, the reader nods and clicks away. Make it felt through the situation and the cost ("Sunday, 9pm, and the invoice is still not sent"), not through a body sensation ("your stomach drops"). Emotion rendered through the body is one of the clearest model tells in the research behind `structural-tells.md` (rule 3).
 - **Solve.** Introduce your offer as the answer. Promise. Prove. Call to action.
 
 Example structure for a 90-second sales email:
