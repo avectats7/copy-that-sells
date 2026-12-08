@@ -20,11 +20,14 @@ DIST_DIR = REPO_ROOT / "dist"
 OUT_FILE = DIST_DIR / f"{SKILL_NAME}.skill"
 
 EXCLUDE_NAMES = {".DS_Store"}
-EXCLUDE_SUFFIXES = (".swp", ".swo")
+EXCLUDE_SUFFIXES = (".swp", ".swo", ".pyc", ".pyo")
+EXCLUDE_DIRS = {"__pycache__"}
 
 
 def excluded(path: Path) -> bool:
     if ".git" in path.parts:
+        return True
+    if EXCLUDE_DIRS.intersection(path.parts):
         return True
     if path.name in EXCLUDE_NAMES:
         return True

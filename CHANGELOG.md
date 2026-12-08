@@ -20,6 +20,7 @@ The structural layer. Built from a full read of StoryScope (Russell et al., COLM
 
 ### Fixed
 - The templates and the example output broke the skill's own rules. The landing page template recommended "Imagine..." and "Picture..." (both banned), the manifesto template prescribed "We believe" and "Join us" and a closing paragraph that sums it all up, the swipe file carried "This changes everything" (banned) and invented copy under real brand names, and the Napwell example output carried fabricated testimonials, an unverified "patented" claim and connector dashes while scoring itself 9/10. All rewritten. The Napwell testimonials are placeholders now, as the truth layer requires.
+- `scripts/build-skill.py` now skips `__pycache__` and `.pyc` files. Running the validator tests before a build had put a compiled cache file into the bundle, and CI rejected it as drift.
 - The README counted eight reference files. There are eleven, plus `banned-patterns.txt`.
 - Connector dashes removed from the templates, the swipe file, the test notes, the validator output, the README, the evals README and the marketplace manifest. The testimonial attribution dash stays where `self-edit.md` allows it.
 - `formats.md` (manifesto) no longer recommends "We believe X" as the opener, and the close rule now rejects the summary line.
